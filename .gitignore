@@ -1,0 +1,30 @@
+# Runtime data
+data/
+screenshots/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environment
+.env
+.env.*
+.venv/
+venv/
+env/
+
+# macOS / editor noise
+.DS_Store
+.idea/
+.vscode/
+
+# Local scratch files
+*.tmp
+*.bak
